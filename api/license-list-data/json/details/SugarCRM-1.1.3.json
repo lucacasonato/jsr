@@ -6,11 +6,11 @@
   "licenseId": "SugarCRM-1.1.3",
   "crossRef": [
     {
-      "match": "N/A",
+      "match": "false",
       "url": "http://www.sugarcrm.com/crm/SPL",
       "isValid": true,
-      "isLive": false,
-      "timestamp": "2026-07-16T09:30:46Z",
+      "isLive": true,
+      "timestamp": "2026-12-27T19:32:38Z",
       "isWayBackLink": false,
       "order": 0
     }

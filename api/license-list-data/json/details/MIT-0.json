@@ -8,11 +8,20 @@
   "licenseId": "MIT-0",
   "crossRef": [
     {
-      "match": "false",
+      "match": "true",
+      "url": "https://romanrm.net/mit-zero",
+      "isValid": true,
+      "isLive": true,
+      "timestamp": "2026-12-27T19:23:07Z",
+      "isWayBackLink": false,
+      "order": 1
+    },
+    {
+      "match": "true",
       "url": "https://github.com/aws/mit-0",
       "isValid": true,
       "isLive": true,
-      "timestamp": "2026-07-16T09:23:36Z",
+      "timestamp": "2026-12-27T19:23:07Z",
       "isWayBackLink": false,
       "order": 0
     },
@@ -21,18 +30,9 @@
       "url": "https://github.com/awsdocs/aws-cloud9-user-guide/blob/master/LICENSE-SAMPLECODE",
       "isValid": true,
       "isLive": true,
-      "timestamp": "2026-07-16T09:23:37Z",
+      "timestamp": "2026-12-27T19:23:08Z",
       "isWayBackLink": false,
       "order": 2
-    },
-    {
-      "match": "true",
-      "url": "https://romanrm.net/mit-zero",
-      "isValid": true,
-      "isLive": true,
-      "timestamp": "2026-07-16T09:23:37Z",
-      "isWayBackLink": false,
-      "order": 1
     }
   ],
   "seeAlso": [

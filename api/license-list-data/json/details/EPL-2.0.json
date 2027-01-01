@@ -13,7 +13,7 @@
       "url": "https://www.eclipse.org/legal/epl-2.0",
       "isValid": true,
       "isLive": true,
-      "timestamp": "2026-07-16T09:31:23Z",
+      "timestamp": "2026-12-27T19:30:57Z",
       "isWayBackLink": false,
       "order": 0
     },
@@ -22,16 +22,16 @@
       "url": "https://www.eclipse.org/legal/epl-v20.html",
       "isValid": true,
       "isLive": true,
-      "timestamp": "2026-07-16T09:31:24Z",
+      "timestamp": "2026-12-27T19:30:57Z",
       "isWayBackLink": false,
       "order": 2
     },
     {
-      "match": "true",
+      "match": "false",
       "url": "https://www.opensource.org/license/EPL-2.0",
       "isValid": true,
       "isLive": true,
-      "timestamp": "2026-07-16T09:31:24Z",
+      "timestamp": "2026-12-27T19:30:58Z",
       "isWayBackLink": false,
       "order": 1
     },
@@ -40,7 +40,7 @@
       "url": "https://projects.eclipse.org/license/epl-2.0",
       "isValid": true,
       "isLive": true,
-      "timestamp": "2026-07-16T09:31:24Z",
+      "timestamp": "2026-12-27T19:30:58Z",
       "isWayBackLink": false,
       "order": 3
     }
